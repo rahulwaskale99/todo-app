@@ -12,3 +12,7 @@ Features:
 * Uses bodyParser to parse the user input from the text box.
 * Uses mustache to display arrays on the main page.
 * Uses POST routes to move and remove items from different lists.
+
+## Current scope
+
+Tasks are stored in two in-memory arrays inside the Node.js process. They are not written to a database or file, so restarting the application clears both lists. This is a small single-process demo: it has no authentication, persistent storage, or automated test suite, and should not be used as a multi-user task service without those additions.
